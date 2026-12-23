@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://madacorp-ia.github.io/sitemap.xml
+Sitemap: https://madacorp-ia.github.io/sitemap.txt
