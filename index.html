@@ -277,6 +277,10 @@
     html{scroll-behavior:auto}
     *,*::before,*::after{transition:none!important}
   }
+  .services-liens{margin-top:40px}
+  .liens-services{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:14px}
+  .liens-services a{display:block;padding:9px 16px;border:1px solid var(--trait-sombre);border-radius:999px;text-decoration:none;font-size:.95rem;font-weight:500}
+  .liens-services a:hover{border-color:var(--turquoise);color:var(--turquoise)}
 </style>
 </head>
 <body>
@@ -426,6 +430,10 @@
           <span class="rond" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
       </div>
+      <nav class="services-liens" aria-label="Pages par service">
+        <p class="eyebrow">En détail</p>
+        <ul class="liens-services"><li><a href="logiciel-sur-mesure.html">Logiciel sur mesure</a></li><li><a href="crm-sur-mesure.html">CRM sur mesure</a></li><li><a href="erp-sur-mesure.html">ERP et gestion</a></li><li><a href="automatisation-ia.html">Automatisation et IA</a></li><li><a href="tableau-de-bord-financier.html">Tableaux de bord financiers</a></li></ul>
+      </nav>
     </div>
   </section>
 
